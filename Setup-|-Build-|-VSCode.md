@@ -14,7 +14,8 @@ Note: Installation files will be in PhysX/physx/install/linux; Build files will 
   * EIGEN_DIR (eigen's folder)
 * Run make
 
-CMake Example: `cmake -DPHYSX_INSTALL_DIR='~/PhysX/physx/install/linux' -DPHYSX_BUILD_DIR='~/PhysX/physx/bin/linux.clang/release' -DEIGEN_DIR='~/eigen' ..`  
+CMake Example:
+`cmake -DPHYSX_INSTALL_DIR='~/PhysX/physx/install/linux' -DPHYSX_BUILD_DIR='~/PhysX/physx/bin/linux.clang/release' -DEIGEN_DIR='~/eigen' ..`  
 
 ### VSCode Setup
 #### Plugins required
