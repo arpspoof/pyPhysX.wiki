@@ -24,13 +24,27 @@ In Arch Linux, generate_projects.sh may fail. Try to add the following in physx/
 * Clone this repository
 * Create a folder named build and cd to this folder
 * Run cmake to the parent folder and specify the following arguments:
-  * PHYSX_INSTALL_DIR (PhysX installation files folder. e.g. physx/install/linux)
-  * PHYSX_BUILD_DIR (PhysX build files folder. e.g. physx/bin/linux.clang/release)
-  * EIGEN_DIR (eigen's source folder, can be directly cloned from their git repo)
-  * BUILD_API (Default ON) (Choose whether or not to build python API binding)
-  * BUILD_API_DIR (Must be specified if BUILD_API is ON, default is ${CMAKE_BINARY_DIR}/pyPhysX) (Folder to output generated python files)
-  * BUILD_EXAMPLES (Default ON) (Choose whether or not to build c++ example, will deprecate soon)
-  * BUILD_TESTS (Default ON) (Choose whether or not to build unit tests)
+  * `PHYSX_INSTALL_DIR`
+    * PhysX installation files folder 
+    * e.g. physx/install/linux
+  * `PHYSX_BUILD_DIR`
+    * PhysX build files folder 
+    * e.g. physx/bin/linux.clang/release
+  * `EIGEN_DIR` 
+    * eigen's source folder, can be directly cloned from their git repo
+  * `BUILD_API`
+    * Choose whether or not to build python API binding
+    * Default ON
+  * `BUILD_API_DIR`
+    * Folder to output generated python files
+    * Must be specified if BUILD_API is ON 
+    * Default is ${CMAKE_BINARY_DIR}/pyPhysX)
+  * `BUILD_EXAMPLES`
+    * Choose whether or not to build c++ example, will deprecate soon
+    * Default ON
+  * `BUILD_TESTS` 
+    * Choose whether or not to build unit tests
+    * Default ON
 * Run make
 
 ~~CMake Example:~~
