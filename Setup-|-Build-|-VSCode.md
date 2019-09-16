@@ -28,7 +28,7 @@ In Arch Linux, generate_projects.sh may fail. Try to add the following in physx/
   * PHYSX_BUILD_DIR (PhysX build files folder. e.g. physx/bin/linux.clang/release)
   * EIGEN_DIR (eigen's source folder, can be directly cloned from their git repo)
   * BUILD_API (Default ON) (Choose whether or not to build python API binding)
-  * BUILD_API_DIR (Must be specified if BUILD_API is ON) (Folder to output generated python files)
+  * BUILD_API_DIR (Must be specified if BUILD_API is ON, default is ${CMAKE_BINARY_DIR}/pyPhysX) (Folder to output generated python files)
   * BUILD_EXAMPLES (Default ON) (Choose whether or not to build c++ example, will deprecate soon)
   * BUILD_TESTS (Default ON) (Choose whether or not to build unit tests)
 * Run make
